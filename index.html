@@ -1,0 +1,77 @@
+<!-- <p id="one">
+    hello
+</p>
+<h1 id="title">Hello World</h1>
+<script>
+    var para=document.getElementById("one")
+    console.log(para.textContent)
+    para.textContent="Bye "
+    var head=document.getElementById("title")
+    console.log(head.textContent)
+    head.textContent="Bye world"
+</script> -->
+
+ <!-- <h1 id="title">hello world</h1>
+ <button onclick="change()">cancel</button>
+ <script>
+    var head=document.getElementById("title")
+    console.log(head.textContent)
+    function change(){
+        head.textContent="bye world"
+    }
+ </script> -->
+
+ <!-- <input id="num1" value="34">
+ <input id="num2" value="26" >
+ <button onclick="result()">add</button>
+ <p id="result" >result</p>
+ <script>
+    var data1=document.getElementById("num1")
+    var data2=document.getElementById("num2")
+    var final=document.getElementById("result")
+   
+       
+    function result(){
+        var box1value=Number(data1.value)
+        var box2value=Number(data2.value)
+        var total=box1value+box2value
+        final.textContent=total
+    }
+    
+        
+    
+ </script> -->
+
+<!-- var a=Math.random()
+ console.log(Math.floor(a*10)+1) -->
+
+ <!-- guess the number from one to tem problem -->
+
+ <h1>Guess The Number From One to Ten</h1>
+ <input id="guessnumber">
+ <Button onclick="check()">Check</Button>
+ <p id="result">you are Wrong/Right</p>
+ <p id="score">Score:10</p>
+ <script>
+     var guessnumber=document.getElementById("guessnumber")
+     var result=document.getElementById("result")
+     var score=document.getElementById("score")
+     var randomNumber=Math.floor(Math.random()*10)+1
+     
+     var tscore=10
+     function check()
+     {
+         var enterednumber=guessnumber.value
+         if(randomNumber==enterednumber){
+           result.textContent="Right"
+           alert("yow won")
+         }
+         else{
+            tscore=tscore-1
+            score.textContent="score:"+tscore
+            result.textContent="Wrong"
+         }
+     }
+</script>
+
+
